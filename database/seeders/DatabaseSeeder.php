@@ -26,6 +26,7 @@ class DatabaseSeeder extends Seeder
             'name' => 'Client User',
             'email' => 'client@example.com',
         ])->assignRole(RoleName::Cliente);
+        //password = password
 
         $this->call(ClassificationSeeder::class);
         $this->call(ProductSeeder::class);
